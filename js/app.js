@@ -59,7 +59,7 @@ function openModal(pokemon) {
   
   const types = pokemon.types.map(t => t.type.name) // modify pokemon types array 
   const typeBadges = types.map(type =>
-    `<span class="type-badge ${type}">${type}</span>`
+    `<span class="modal-type-label ${type}">${type}</span>`
   ).join("")
 
   const statusBadges = pokemon.stats.map(s => 

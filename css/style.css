@@ -219,6 +219,7 @@ body {
     margin: 10px 0;
 }
 
+
 .normal { background-color: #A8A878; --type-shadow: #888861; }
 .fire { background-color: #F08030; --type-shadow: #b86224; }
 .water { background-color: #6890F0; --type-shadow: #5374c3; }
@@ -237,6 +238,14 @@ body {
 .dark { background-color: #705848; --type-shadow: #513f33; }
 .steel { background-color: #B8B8D0; --type-shadow: #858597; }
 .fairy { background-color: #EE99AC; --type-shadow: #b56f7e; }
+
+.modal-type-label {
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
 
 .stat-row {
     display: flex;

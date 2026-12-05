@@ -195,7 +195,7 @@ body {
     cursor: pointer;
     color: white;
     border: 2px solid transparent;
-    box-shadow: 0 7px 0 0px var(--accent-red);
+    box-shadow: 0 7px 0 0px var(--type-shadow, var(--accent-red));
 
 }
 
@@ -227,24 +227,42 @@ body {
     text-transform: capitalize;
 }
 
-.normal { background-color: #A8A878; }
-.fire { background-color: #F08030; }
-.water { background-color: #6890F0; }
-.electric { background-color: #F8D030; }
-.grass { background-color: #78C850; }
-.ice { background-color: #98D8D8; }
-.fighting { background-color: #C03028; }
-.poison { background-color: #A040A0; }
-.ground { background-color: #E0C068; }
-.flying { background-color: #A890F0; }
-.psychic { background-color: #F85888; }
-.bug { background-color: #A8B820; }
-.rock { background-color: #B8A038; }
-.ghost { background-color: #705898; }
-.dragon { background-color: #7038F8; }
-.dark { background-color: #705848; }
-.steel { background-color: #B8B8D0; }
-.fairy { background-color: #EE99AC; }
+.normal { background-color: #A8A878; 
+        --type-shadow: #888861;}
+.fire { background-color: #F08030; 
+        --type-shadow: #b86224;}
+.water { background-color: #6890F0; 
+        --type-shadow: #5374c3;}
+.electric { background-color: #F8D030; 
+        --type-shadow: #c7a624;}
+.grass { background-color: #78C850; 
+        --type-shadow: #5b983c;}
+.ice { background-color: #98D8D8; 
+        --type-shadow: #74a8a8;}
+.fighting { background-color: #C03028;
+        --type-shadow: #91211b; }
+.poison { background-color: #A040A0; 
+        --type-shadow: #6d296d;}
+.ground { background-color: #E0C068; 
+        --type-shadow: #b29954;}
+.flying { background-color: #A890F0;
+        --type-shadow: #7f6db7; }
+.psychic { background-color: #F85888; 
+        --type-shadow: #b53e61;}
+.bug { background-color: #A8B820; 
+        --type-shadow: #828e18;}
+.rock { background-color: #B8A038;
+        --type-shadow: #907d29; }
+.ghost { background-color: #705898;
+        --type-shadow: #503d6d; }
+.dragon { background-color: #7038F8; 
+        --type-shadow: #5427bb;}
+.dark { background-color: #705848;
+        --type-shadow: #513f33; }
+.steel { background-color: #B8B8D0;
+        --type-shadow: #858597; }
+.fairy { background-color: #EE99AC; 
+        --type-shadow: #b56f7e;}
 
 .stat-row {
     display: flex;

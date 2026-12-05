@@ -219,6 +219,14 @@ body {
     margin: 10px 0;
 }
 
+.modal-type-label {
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
 .normal { background-color: #A8A878; }
 .fire { background-color: #F08030; }
 .water { background-color: #6890F0; }

@@ -280,17 +280,46 @@ body {
     text-align: right;
 }
 
+/* From Uiverse.io by javierBarroso, adapted for the Pokémon modal */
 #close {
-    position:absolute;
+    position: absolute;
     top: 12px;
     right: 12px;
-    background: var(--accent-red);
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 5px;
+    background: rgba(180, 83, 107, 0.11);
     color: white;
-    border: none;
-    border-radius: 50%;
-    width: 30px;
-    height: 30px;
-    font-size: 16px;
     cursor: pointer;
-    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+#close .X,
+#close .Y {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 22px;
+    height: 2px;
+    border-radius: 1px;
+    background-color: currentColor;
+}
+
+#close .X {
+    transform: translate(-50%, -50%) rotate(45deg);
+}
+
+#close .Y {
+    transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+#close:hover {
+    background-color: var(--accent-red);
+}
+
+#close:focus-visible {
+    outline: 2px solid var(--yellow);
+    outline-offset: 3px;
 }

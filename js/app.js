@@ -74,7 +74,10 @@ function openModal(pokemon) {
 
   const content = document.getElementById("modal-content")
   content.innerHTML = `
-  <button id="close">x</button>
+  <button id="close" type="button" aria-label="Close Pokémon details">
+  <span class="X" aria-hidden="true"></span>
+  <span class="Y" aria-hidden="true"></span>
+  </button>
   <img src="${pokemon.sprites.other["official-artwork"].front_default}">
   <h2 id="modal-name"> ${pokemon.name} </h2>
   <div id="modal-hw">
